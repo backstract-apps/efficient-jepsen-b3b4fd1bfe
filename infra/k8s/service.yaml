@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: efficient-jepsen-b3b4fd1bfe-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: efficient-jepsen-b3b4fd1bfe
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
